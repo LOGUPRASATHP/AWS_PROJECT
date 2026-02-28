@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Booking Confirmed!</h2>
+<p>Booking ID: {{ booking['booking_id'] }}</p>
+<p>Movie: {{ booking['movie_id'] }}</p>
+<p>Name: {{ booking['name'] }}</p>
+<p>Seats: {{ booking['seats'] }}</p>
+<a href="{{ url_for('index') }}">Back to Home</a>
+{% endblock %}

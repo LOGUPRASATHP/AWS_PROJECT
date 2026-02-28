@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Book Tickets for {{ movie['title'] }}</h2>
+<form method="POST">
+    <label>Name:</label>
+    <input type="text" name="name" required>
+    <label>Seats:</label>
+    <input type="number" name="seats" min="1" required>
+    <button type="submit">Confirm Booking</button>
+</form>
+{% endblock %}

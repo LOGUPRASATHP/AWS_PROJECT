@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ movie['title'] }}</h2>
+<p>{{ movie['description'] }}</p>
+<a href="{{ url_for('book_ticket', movie_id=movie['movie_id']) }}">Book Tickets</a>
+{% endblock %}
